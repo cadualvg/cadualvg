@@ -6,17 +6,17 @@ Sou desenvolvedor full-stack e gestor de automação em uma agência de marketin
 
 📍 São Paulo, Brasil · Node.js, JavaScript, MySQL e n8n
 
-[Jogar](#fila-de-eventos) · [Projetos](#projetos) · [Contato](#contato)
+[Acessar meu portfólio interativo](https://cadualvg.github.io/cadualvg/) · [Jogar](#fila-de-eventos) · [Projetos](#projetos) · [Contato](#contato)
 
 ## Fila de Eventos
 
 Um minigame em pixel art. Pule as caixas travadas, colete sinais e mantenha a fila de eventos em movimento.
 
-<a href="https://cadualvg.github.io/cadualvg/">
+<a href="https://cadualvg.github.io/cadualvg/#fila-de-eventos">
   <img src="./assets/fila-de-eventos.png" alt="Prévia do jogo Fila de Eventos: um robô salta para coletar um sinal na central de automação" width="840">
 </a>
 
-<a href="https://cadualvg.github.io/cadualvg/">
+<a href="https://cadualvg.github.io/cadualvg/#fila-de-eventos">
   <img src="./assets/jogar.png" alt="Jogar no GitHub Pages" width="240">
 </a>
 

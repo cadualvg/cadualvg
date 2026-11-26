@@ -3,45 +3,109 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#211e34">
-  <meta name="description" content="Pule caixas e colete sinais em Fila de Eventos, um minigame de Carlos Alvarenga. Jogue com teclado ou toque.">
-  <title>Fila de Eventos · Carlos Alvarenga</title>
+  <meta name="theme-color" content="#f8edda">
+  <meta name="description" content="Portfólio de Carlos Eduardo Alvarenga Goes, desenvolvedor full-stack e gestor de automação. Veja meus projetos e jogue Fila de Eventos.">
+  <link rel="canonical" href="https://cadualvg.github.io/cadualvg/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Carlos Alvarenga · Portfólio">
+  <meta property="og:description" content="Desenvolvimento full-stack, automações com n8n e um jogo em pixel art.">
+  <meta property="og:url" content="https://cadualvg.github.io/cadualvg/">
+  <meta property="og:locale" content="pt_BR">
+  <title>Carlos Alvarenga · Portfólio</title>
   <link rel="icon" href="robo.png" type="image/png">
   <link rel="stylesheet" href="style.css">
   <script type="module" src="game.js"></script>
 </head>
 <body>
-  <main class="cabinet">
-    <header class="intro">
-      <a class="back" href="https://github.com/cadualvg">← Perfil de Carlos Alvarenga</a>
-      <h1>Fila de<br class="title-break"> Eventos</h1>
-      <p>Pule as caixas travadas e colete sinais.</p>
-    </header>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header page">
+    <a class="home" href="#apresentacao">
+      <img src="robo.png" width="32" height="32" alt="">
+      <span>cadualvg</span>
+    </a>
+    <nav aria-label="Navegação principal">
+      <a href="#fila-de-eventos">Jogar</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
 
-    <section class="console" aria-label="Minigame">
-      <dl class="scoreboard">
-        <div><dt>Pontos</dt><dd id="score">0000</dd></div>
-        <div><dt>Sinais</dt><dd id="signals">00</dd></div>
-        <div><dt>Recorde</dt><dd id="best">0000</dd></div>
-      </dl>
-
-      <div class="screen">
-        <canvas id="stage" width="384" height="192" aria-hidden="true"></canvas>
-        <p id="status" class="status" role="status" aria-atomic="true"></p>
+  <main id="conteudo" class="page">
+    <section id="apresentacao" class="intro" aria-labelledby="name">
+      <div>
+        <h1 id="name">Carlos Eduardo <span>Alvarenga Goes</span></h1>
+        <p class="role">Desenvolvedor full-stack e gestor de automação</p>
+        <p class="intro-description">Crio landing pages, APIs REST e automações com n8n para conectar sistemas e reduzir trabalho manual.</p>
+        <div class="intro-links">
+          <span>São Paulo, Brasil</span>
+          <a class="external" href="https://github.com/cadualvg">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
-
-      <div class="controls">
-        <button id="action" class="action" type="button" aria-describedby="help" disabled>Jogar</button>
-        <button id="pause" class="pause" type="button" aria-keyshortcuts="Escape" disabled>Pausar</button>
-      </div>
-      <p class="help" id="help">Use <kbd>Espaço</kbd> ou <kbd>↑</kbd> para pular. No celular, toque na pista ou no botão.</p>
-      <noscript><p class="help">Ative o JavaScript para jogar.</p></noscript>
+      <img class="intro-art" src="perfil-pixel.png" width="648" height="480" alt="">
     </section>
 
-    <footer class="credits">
-      <span>Feito por Carlos Alvarenga</span>
-      <a href="https://github.com/cadualvg/cadualvg/tree/main/docs">Ver código no GitHub ↗</a>
-    </footer>
+    <section id="fila-de-eventos" class="game-section" aria-labelledby="game-title">
+      <div class="section-heading">
+        <div>
+          <h2 id="game-title">Fila de Eventos</h2>
+          <p>Pule as caixas travadas, colete sinais e mantenha a fila em movimento.</p>
+        </div>
+        <a class="external" href="https://github.com/cadualvg/cadualvg/tree/main/docs">Ver código <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <div class="console">
+        <dl class="scoreboard">
+          <div><dt>Pontos</dt><dd id="score">0000</dd></div>
+          <div><dt>Sinais</dt><dd id="signals">00</dd></div>
+          <div><dt>Recorde</dt><dd id="best">0000</dd></div>
+        </dl>
+
+        <div class="screen">
+          <canvas id="stage" width="384" height="192" aria-hidden="true"></canvas>
+          <p id="status" class="status" role="status" aria-atomic="true"></p>
+        </div>
+
+        <div class="controls-panel">
+          <div class="controls">
+            <button id="action" class="action" type="button" aria-describedby="help" disabled>Jogar</button>
+            <button id="pause" class="pause" type="button" aria-keyshortcuts="Escape" disabled>Pausar</button>
+          </div>
+          <p class="help" id="help">Com o jogo em foco, use <kbd>Espaço</kbd> ou <kbd>↑</kbd> para pular. No celular, toque na pista ou no botão.</p>
+          <noscript><p class="help">Ative o JavaScript para jogar.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos" class="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projetos</h2>
+      <div class="project-list">
+        <article class="project">
+          <h3><a href="https://github.com/cadualvg/amigo-secreto">Amigo Secreto <span aria-hidden="true">↗</span></a></h3>
+          <p>API REST para criar grupos e organizar sorteios. Implementei controle de acesso por papel e uma regra que impede o participante de tirar a si mesmo.</p>
+          <p class="project-stack">Node.js · Express · MySQL</p>
+        </article>
+        <article class="project">
+          <h3><a href="https://github.com/cadualvg/U-UNICID-ADS-FRONTEND-2260028-N4-2-2026-M-PEQUENOS-VALORES">Pequenos Valores <span aria-hidden="true">↗</span></a></h3>
+          <p>Site acadêmico com páginas de serviços, portfólio e orçamento.</p>
+          <p class="project-stack">HTML · CSS</p>
+        </article>
+      </div>
+    </section>
   </main>
+
+  <footer id="contato" class="footer page">
+    <div>
+      <h2>Contato</h2>
+      <p>Aberto a oportunidades de estágio e júnior em desenvolvimento full-stack.</p>
+      <ul class="contact-links">
+        <li><a class="external" href="https://www.linkedin.com/in/carlos-alvarenga-g/">LinkedIn <span aria-hidden="true">↗</span></a></li>
+        <li><a href="mailto:cadualvg@gmail.com">E-mail</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Formação</h2>
+      <p>Engenharia de Software na UNINTER, ADS na Unicid e Técnico em Desenvolvimento de Sistemas pela ETEC Itaquera.</p>
+    </div>
+  </footer>
 </body>
 </html>

@@ -1,6 +1,7 @@
 import { createScene, FLOOR } from "./scene.js";
 
 const stage = document.querySelector("#stage");
+const gamePanel = stage.closest(".console");
 const action = document.querySelector("#action");
 const pause = document.querySelector("#pause");
 const status = document.querySelector("#status");
@@ -77,8 +78,10 @@ function startGame(ctx) {
   }
 
   function resume() {
+    const focusAction = mode === "paused" && document.activeElement === pause;
     previous = undefined;
     showMode("playing");
+    if (focusAction) action.focus({ preventScroll: true });
     frame = requestAnimationFrame(tick);
   }
 
@@ -86,9 +89,11 @@ function startGame(ctx) {
     if (mode === "paused") {
       resume();
     } else if (mode === "playing") {
+      const focusPause = document.activeElement === action;
       cancelAnimationFrame(frame);
       saveRecord();
       showMode("paused");
+      if (focusPause) pause.focus({ preventScroll: true });
     }
   }
 
@@ -159,8 +164,11 @@ function startGame(ctx) {
 
   action.addEventListener("click", primaryAction);
   pause.addEventListener("click", togglePause);
-  stage.addEventListener("click", primaryAction);
-  window.addEventListener("keydown", (event) => {
+  stage.addEventListener("click", () => {
+    primaryAction();
+    action.focus({ preventScroll: true });
+  });
+  gamePanel.addEventListener("keydown", (event) => {
     if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey) return;
     if (event.key === "Escape" && mode !== "ready" && mode !== "over") {
       event.preventDefault();
@@ -176,6 +184,10 @@ function startGame(ctx) {
   document.addEventListener("visibilitychange", () => {
     if (document.hidden && mode === "playing") togglePause();
   });
+  const visibility = new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting && mode === "playing") togglePause();
+  });
+  visibility.observe(stage);
   window.addEventListener("pagehide", saveRecord);
   updateScore();
   showMode("ready");
