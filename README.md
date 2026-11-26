@@ -18,7 +18,7 @@ Landing page da edição de 2026 do evento em Jacareí, com apresentação dos p
   <img src="./assets/lp-barbers-vale.webp" alt="Ver a landing page do Barbers Vale 2026, com prévia em desktop e celular" width="840">
 </a>
 
-[Ver página do Barbers Vale ↗](https://lp.barbersvale.com.br/)
+[Ver página do Barbers Vale ↗](https://lp.barbersvale.com.br/) · [Ver case do Barbers Vale](https://github.com/cadualvg/barbers-vale)
 
 ### Barbalhada Barbearia
 
@@ -28,7 +28,7 @@ Landing page com serviços, galeria, informações sobre as duas unidades e opç
   <img src="./assets/lp-barbalhada.webp" alt="Ver a landing page da Barbalhada Barbearia, com prévia em desktop e celular" width="840">
 </a>
 
-[Ver página da Barbalhada ↗](https://barbalhada.vercel.app/)
+[Ver página da Barbalhada ↗](https://barbalhada.vercel.app/) · [Ver case da Barbalhada](https://github.com/cadualvg/barbalhada)
 
 ## Formação
 
