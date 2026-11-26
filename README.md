@@ -20,25 +20,15 @@ Landing page da edição de 2026 do evento em Jacareí, com apresentação dos p
 
 [Ver página do Barbers Vale ↗](https://lp.barbersvale.com.br/)
 
-### Daniel’s Games e Informática
+### Barbalhada Barbearia
 
-Vitrine de celulares, consoles e acessórios com consulta de preços pelo WhatsApp.
+Landing page com serviços, galeria, informações sobre as duas unidades e opções de agendamento.
 
-<a href="https://daniels-games-e-informatica.vercel.app/">
-  <img src="./assets/lp-daniels.webp" alt="Ver a landing page da Daniel’s Games e Informática, com prévia em desktop e celular" width="840">
+<a href="https://barbalhada.vercel.app/">
+  <img src="./assets/lp-barbalhada.webp" alt="Ver a landing page da Barbalhada Barbearia, com prévia em desktop e celular" width="840">
 </a>
 
-[Ver página da Daniel’s Games ↗](https://daniels-games-e-informatica.vercel.app/)
-
-### Ateliê da Mone
-
-Apresentação de peças de crochê sob encomenda, com contato para pedir orçamento.
-
-<a href="https://lp.ateliedamone.com.br/">
-  <img src="./assets/lp-atelie-da-mone.webp" alt="Ver a landing page do Ateliê da Mone, com prévia em desktop e celular" width="840">
-</a>
-
-[Ver página do Ateliê da Mone ↗](https://lp.ateliedamone.com.br/)
+[Ver página da Barbalhada ↗](https://barbalhada.vercel.app/)
 
 ## Formação
 
