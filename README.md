@@ -10,15 +10,15 @@ São Paulo, Brasil · [Landing pages](#landing-pages-em-destaque) · [Contato](#
 
 ## Landing pages em destaque
 
-### Stone Barbearia
+### Barbers Vale 2026
 
-Página para conhecer os planos do Stone Club e agendar a primeira visita à barbearia.
+Landing page da edição de 2026 do evento em Jacareí, com apresentação dos palestrantes e opções de ingresso individual ou em grupo.
 
-<a href="https://stone-barbearia.vercel.app/">
-  <img src="./assets/lp-stone.webp" alt="Ver a landing page da Stone Barbearia, com prévia em desktop e celular" width="840">
+<a href="https://lp.barbersvale.com.br/">
+  <img src="./assets/lp-barbers-vale.webp" alt="Ver a landing page do Barbers Vale 2026, com prévia em desktop e celular" width="840">
 </a>
 
-[Ver página da Stone Barbearia ↗](https://stone-barbearia.vercel.app/)
+[Ver página do Barbers Vale ↗](https://lp.barbersvale.com.br/)
 
 ### Daniel’s Games e Informática
 
