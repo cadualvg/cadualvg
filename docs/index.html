@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#211e34">
+  <meta name="description" content="Pule caixas e colete sinais em Fila de Eventos, um minigame de Carlos Alvarenga. Jogue com teclado ou toque.">
+  <title>Fila de Eventos · Carlos Alvarenga</title>
+  <link rel="icon" href="robo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="game.js"></script>
+</head>
+<body>
+  <main class="cabinet">
+    <header class="intro">
+      <a class="back" href="https://github.com/cadualvg">← Perfil de Carlos Alvarenga</a>
+      <h1>Fila de<br class="title-break"> Eventos</h1>
+      <p>Pule as caixas travadas e colete sinais.</p>
+    </header>
+
+    <section class="console" aria-label="Minigame">
+      <dl class="scoreboard">
+        <div><dt>Pontos</dt><dd id="score">0000</dd></div>
+        <div><dt>Sinais</dt><dd id="signals">00</dd></div>
+        <div><dt>Recorde</dt><dd id="best">0000</dd></div>
+      </dl>
+
+      <div class="screen">
+        <canvas id="stage" width="384" height="192" aria-hidden="true"></canvas>
+        <p id="status" class="status" role="status" aria-atomic="true"></p>
+      </div>
+
+      <div class="controls">
+        <button id="action" class="action" type="button" aria-describedby="help" disabled>Jogar</button>
+        <button id="pause" class="pause" type="button" aria-keyshortcuts="Escape" disabled>Pausar</button>
+      </div>
+      <p class="help" id="help">Use <kbd>Espaço</kbd> ou <kbd>↑</kbd> para pular. No celular, toque na pista ou no botão.</p>
+      <noscript><p class="help">Ative o JavaScript para jogar.</p></noscript>
+    </section>
+
+    <footer class="credits">
+      <span>Feito por Carlos Alvarenga</span>
+      <a href="https://github.com/cadualvg/cadualvg/tree/main/docs">Ver código no GitHub ↗</a>
+    </footer>
+  </main>
+</body>
+</html>

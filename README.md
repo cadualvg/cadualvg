@@ -1,54 +1,44 @@
-# Carlos Eduardo Alvarenga Goes
+<h1>
+  <img src="./assets/carlos-alvarenga.png" alt="Carlos Eduardo Alvarenga Goes" width="840">
+</h1>
 
-**Desenvolvedor Full-Stack** · Node.js · JavaScript · Automações com n8n
+Sou desenvolvedor full-stack e gestor de automação em uma agência de marketing. Desenvolvo landing pages, APIs REST e fluxos com n8n para conectar sistemas e reduzir trabalho manual.
 
-Trabalho como **Gestor de Automação** numa agência de marketing, entregando landing pages, APIs e automações para clientes reais — com prazo, escopo definido e manutenção depois do deploy.
+📍 São Paulo, Brasil · Node.js, JavaScript, MySQL e n8n
 
-📍 São Paulo, Brasil  ·  🎓 Eng. de Software (UNINTER) + ADS (Unicid)  ·  🏫 Técnico em Desenvolvimento de Sistemas (ETEC Itaquera)
+[Jogar](#fila-de-eventos) · [Projetos](#projetos) · [Contato](#contato)
 
----
+## Fila de Eventos
 
-## O que eu faço no dia a dia
+Um minigame em pixel art. Pule as caixas travadas, colete sinais e mantenha a fila de eventos em movimento.
 
-- **Landing pages** para empresas — HTML, CSS e JavaScript, com foco em conversão e performance
-- **Automações e integrações** com **n8n**, conectando sistemas e eliminando trabalho manual
-- **APIs REST** em Node.js + Express + MySQL
-- Rotina de entrega real: requisito ambíguo, prazo curto e ajuste depois que está no ar
+<a href="https://cadualvg.github.io/cadualvg/">
+  <img src="./assets/fila-de-eventos.png" alt="Prévia do jogo Fila de Eventos: um robô salta para coletar um sinal na central de automação" width="840">
+</a>
 
----
+<a href="https://cadualvg.github.io/cadualvg/">
+  <img src="./assets/jogar.png" alt="Jogar no GitHub Pages" width="240">
+</a>
+
+**Controles** · Espaço ou ↑ no teclado, toque na tela no celular. [Ver código](./docs)
 
 ## Projetos
 
-### 🎁 [Amigo Secreto — API REST](https://github.com/cadualvg/amigo-secreto)
+### [Amigo Secreto — API REST](https://github.com/cadualvg/amigo-secreto)
 
-Back-end em **Node.js + Express + MySQL** com regras de negócio de verdade — não é CRUD de tutorial.
+API em Node.js, Express e MySQL que gerencia grupos e sorteios de amigo secreto. Implementei controle de acesso por papel, transições do grupo e um sorteio em que ninguém tira a si mesmo.
 
-- Sorteio que **garante que ninguém tire a si mesmo**
-- Controle de acesso por papel (organizador × participante) com **middlewares customizados**
-- Máquina de estados do grupo: `aberto → travado → sorteado`, com transições irreversíveis bloqueadas
-- Arquitetura em camadas: `controllers/`, `routes/`, `middlewares/`, `config/`
-- Tratamento de erro centralizado, sem `try/catch` repetido nos controllers
+### [Pequenos Valores — site acadêmico](https://github.com/cadualvg/U-UNICID-ADS-FRONTEND-2260028-N4-2-2026-M-PEQUENOS-VALORES)
 
-`Node.js` `Express` `MySQL` `REST` `dotenv`
+Projeto acadêmico de front-end em HTML e CSS, com páginas de serviços, portfólio e orçamento.
 
----
+## Formação
 
-## Stack
-
-| | |
-|---|---|
-| **Back-end** | Node.js · Express · MySQL · MongoDB · PHP |
-| **Front-end** | JavaScript · React · HTML5 · CSS3 · TailwindCSS · Bootstrap |
-| **Automação** | n8n · Lovable · integração de APIs |
-| **Ferramentas** | Git · GitHub · REST |
-
-**Estudando agora:** React, testes automatizados e arquitetura de aplicações.
-
----
+- Engenharia de Software na UNINTER e Análise e Desenvolvimento de Sistemas na Unicid
+- Técnico em Desenvolvimento de Sistemas pela ETEC Itaquera
 
 ## Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlos-alvarenga-g/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cadualvg@gmail.com)
+Aberto a oportunidades de estágio e júnior em desenvolvimento full-stack.
 
-**Aberto a oportunidades de estágio e júnior em desenvolvimento full-stack.**
+[LinkedIn](https://www.linkedin.com/in/carlos-alvarenga-g/) · [E-mail](mailto:cadualvg@gmail.com)

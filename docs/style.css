@@ -1,0 +1,151 @@
+:root {
+  color-scheme: light;
+  --paper: #f8edda;
+  --ink: #251e36;
+  --muted: #61536b;
+  --case: #28233c;
+  --trim: #514567;
+  --amber: #ffc875;
+  --mint: #9fe7d0;
+  font-family: system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-image: radial-gradient(#c9b4a5 1px, transparent 1px);
+  background-size: 12px 12px;
+}
+
+button, a { -webkit-tap-highlight-color: transparent; }
+a { color: inherit; text-underline-offset: 0.24em; }
+a:focus-visible, button:focus-visible {
+  outline: 3px solid #805118;
+  outline-offset: 4px;
+}
+
+.cabinet {
+  inline-size: min(100% - 28px, 790px);
+  margin-inline: auto;
+  padding-block: 24px 34px;
+}
+
+.intro { margin-block-end: 24px; }
+.back, .credits { font-size: 0.875rem; }
+.back { display: inline-block; padding-block: 8px; font-weight: 650; }
+
+h1 {
+  margin: 12px 0 9px;
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: clamp(2.55rem, 8.5vw, 4.4rem);
+  line-height: 0.98;
+  letter-spacing: -0.085em;
+  text-shadow: 3px 3px #e6b380;
+}
+
+.intro p { margin: 0; color: var(--muted); font-size: 1.02rem; }
+
+.console {
+  background: var(--case);
+  color: var(--paper);
+  border: 3px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--trim), 8px 8px 0 #ddc3a8;
+  padding: 12px;
+}
+
+.scoreboard {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0;
+  padding: 0 0 12px;
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  text-align: center;
+}
+
+.scoreboard div + div { border-inline-start: 2px solid var(--trim); }
+.scoreboard dt { font-size: 0.75rem; color: #d7cadf; }
+.scoreboard dd {
+  margin: 2px 0 0;
+  color: var(--amber);
+  font-weight: 750;
+  font-size: clamp(1.06rem, 4vw, 1.5rem);
+  font-variant-numeric: tabular-nums;
+}
+
+.scoreboard div:nth-child(2) dd { color: var(--mint); }
+
+.screen {
+  position: relative;
+  cursor: pointer;
+  border: 2px solid #71618a;
+  background: #211e34;
+  touch-action: manipulation;
+}
+
+canvas { display: block; width: 100%; height: auto; image-rendering: pixelated; }
+.status {
+  position: absolute;
+  inset: 12% 6% auto;
+  width: max-content;
+  max-width: 88%;
+  margin: 0 auto;
+  background: var(--ink);
+  border: 2px solid var(--amber);
+  box-shadow: 3px 3px 0 #121123;
+  padding: 9px 12px;
+  text-align: center;
+  font-size: 0.875rem;
+  font-weight: 650;
+  pointer-events: none;
+}
+.status:empty { opacity: 0; padding: 0; border: 0; }
+
+.controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 10px;
+  margin-top: 13px;
+}
+
+button {
+  min-height: 48px;
+  padding: 7px 11px;
+  border: 2px solid var(--ink);
+  border-radius: 0;
+  font: 750 0.99rem ui-monospace, "Cascadia Mono", Consolas, monospace;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+button:focus-visible { outline-color: var(--mint); }
+button:disabled { cursor: default; }
+.action { background: var(--amber); color: var(--ink); box-shadow: 0 3px 0 #9b633d; }
+.action:not(:disabled):hover { background: #ffdb9e; }
+.action:not(:disabled):active { transform: translateY(2px); box-shadow: 0 1px 0 #9b633d; }
+.pause { background: #413653; color: var(--paper); border-color: #7f6c93; min-width: 100px; }
+.pause:not(:disabled):hover { background: #524464; }
+.pause:disabled { opacity: 0.65; }
+.help { margin: 13px 0 1px; font-size: 0.81rem; line-height: 1.5; color: #e2d5e8; }
+kbd { background: #433853; padding: 1px 4px; font-size: 0.93em; }
+
+.credits {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 20px;
+  color: var(--muted);
+  margin-top: 25px;
+}
+.credits a { display: inline-block; min-height: 28px; }
+
+@media (min-width: 500px) {
+  .cabinet { padding-block-start: 35px; }
+  .title-break { display: none; }
+  .console { padding: 17px; }
+  .scoreboard { padding-bottom: 15px; }
+  .controls { grid-template-columns: minmax(0, 240px) auto; justify-content: space-between; }
+}
