@@ -6,7 +6,15 @@
 
 Trabalho em uma agência de marketing, onde desenvolvo landing pages, APIs REST e integrações com n8n. Uso JavaScript, Node.js, Express e MySQL.
 
-São Paulo, Brasil · [Landing pages](#landing-pages-em-destaque) · [Contato](#contato)
+São Paulo, Brasil · [Backend](#backend-em-destaque) · [Landing pages](#landing-pages-em-destaque) · [Contato](#contato)
+
+## Backend em destaque
+
+### Amigo Secreto
+
+API REST em Node.js, Express e MySQL para criar grupos, gerenciar participantes e realizar sorteios. Uma transação no MySQL evita sorteios duplicados quando duas solicitações chegam ao mesmo tempo e desfaz as gravações em caso de falha.
+
+[Código da API](https://github.com/cadualvg/amigo-secreto/tree/main/src) · [Código dos testes](https://github.com/cadualvg/amigo-secreto/tree/main/test) · [Testes no GitHub Actions](https://github.com/cadualvg/amigo-secreto/actions/workflows/test.yml)
 
 ## Landing pages em destaque
 
