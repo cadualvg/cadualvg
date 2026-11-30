@@ -1,5 +1,5 @@
 <h1>
-  <img src="./assets/perfil-carlos.png" alt="Carlos Eduardo Alvarenga Goes" width="840">
+  <img src="./assets/perfil-carlos-alvinegro.png" alt="Carlos Eduardo Alvarenga Goes" width="840">
 </h1>
 
 **Desenvolvedor full-stack e gestor de automação**
@@ -7,6 +7,10 @@
 Trabalho em uma agência de marketing, onde desenvolvo landing pages, APIs REST e integrações com n8n. Uso JavaScript, Node.js, Express e MySQL.
 
 São Paulo, Brasil · [Landing pages](#landing-pages-em-destaque) · [Contato](#contato)
+
+<p align="center">
+  <picture><img src="./assets/ornamento-meio-campo.png" alt="" width="520"></picture>
+</p>
 
 ## Landing pages em destaque
 
@@ -29,6 +33,10 @@ Landing page com serviços, galeria, informações sobre as duas unidades e opç
 </a>
 
 [Ver página da Barbalhada ↗](https://barbalhada.vercel.app/) · [Ver case da Barbalhada](https://github.com/cadualvg/barbalhada)
+
+<p align="center">
+  <picture><img src="./assets/ornamento-escanteio.png" alt="" width="520"></picture>
+</p>
 
 ## Formação
 
