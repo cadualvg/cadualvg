@@ -8,10 +8,6 @@ Trabalho em uma agência de marketing, onde desenvolvo landing pages, APIs REST 
 
 São Paulo, Brasil · [Landing pages](#landing-pages-em-destaque) · [Contato](#contato)
 
-<p align="center">
-  <picture><img src="./assets/ornamento-meio-campo.png" alt="" width="520"></picture>
-</p>
-
 ## Landing pages em destaque
 
 ### Barbers Vale 2026
@@ -33,10 +29,6 @@ Landing page com serviços, galeria, informações sobre as duas unidades e opç
 </a>
 
 [Ver página da Barbalhada ↗](https://barbalhada.vercel.app/) · [Ver case da Barbalhada](https://github.com/cadualvg/barbalhada)
-
-<p align="center">
-  <picture><img src="./assets/ornamento-escanteio.png" alt="" width="520"></picture>
-</p>
 
 ## Formação
 
