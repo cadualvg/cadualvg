@@ -16,6 +16,12 @@ API REST em Node.js, Express e MySQL para criar grupos, gerenciar participantes 
 
 [Testar demo ↗](https://amigo-secreto-production-2d77.up.railway.app/) · [Código da API](https://github.com/cadualvg/amigo-secreto/tree/main/src) · [Código dos testes](https://github.com/cadualvg/amigo-secreto/tree/main/test) · [Testes no GitHub Actions](https://github.com/cadualvg/amigo-secreto/actions/workflows/test.yml)
 
+### API de Leads com n8n
+
+API em TypeScript, Express e PostgreSQL que recebe eventos fictícios, registra um único lead por ID e reenvia automaticamente após falhas temporárias do webhook. A interface mostra o histórico de cada tentativa.
+
+[Código da API](https://github.com/cadualvg/api-leads-n8n) · [Workflow n8n](https://github.com/cadualvg/api-leads-n8n/blob/main/n8n/lead-delivery.json)
+
 ## Landing pages em destaque
 
 ### Barbers Vale 2026
