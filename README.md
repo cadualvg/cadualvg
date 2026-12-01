@@ -10,17 +10,21 @@ São Paulo, Brasil · [Backend](#backend-em-destaque) · [Landing pages](#landin
 
 ## Backend em destaque
 
+### API de Leads com n8n
+
+API em TypeScript, Express e PostgreSQL que recebe eventos fictícios, registra um único lead por ID e reenvia automaticamente após falhas temporárias do webhook. A interface mostra o histórico de cada tentativa.
+
+[Testar demo ↗](https://api-leads-n8n.onrender.com/) · [Código da API](https://github.com/cadualvg/api-leads-n8n) · [Código dos testes](https://github.com/cadualvg/api-leads-n8n/tree/main/test) · [Workflow n8n](https://github.com/cadualvg/api-leads-n8n/blob/main/n8n/lead-delivery.json)
+
+<a href="https://api-leads-n8n.onrender.com/">
+  <img src="./assets/api-leads-reenvio.jpg" alt="Histórico da API de Leads com falha HTTP 503 na primeira tentativa e confirmação HTTP 200 no reenvio" width="840">
+</a>
+
 ### Amigo Secreto
 
 API REST em Node.js, Express e MySQL para criar grupos, gerenciar participantes e realizar sorteios. Uma transação no MySQL evita sorteios duplicados quando duas solicitações chegam ao mesmo tempo e desfaz as gravações em caso de falha.
 
 [Testar demo ↗](https://amigo-secreto-production-2d77.up.railway.app/) · [Código da API](https://github.com/cadualvg/amigo-secreto/tree/main/src) · [Código dos testes](https://github.com/cadualvg/amigo-secreto/tree/main/test) · [Testes no GitHub Actions](https://github.com/cadualvg/amigo-secreto/actions/workflows/test.yml)
-
-### API de Leads com n8n
-
-API em TypeScript, Express e PostgreSQL que recebe eventos fictícios, registra um único lead por ID e reenvia automaticamente após falhas temporárias do webhook. A interface mostra o histórico de cada tentativa.
-
-[Testar demo ↗](https://api-leads-n8n.onrender.com/) · [Código da API](https://github.com/cadualvg/api-leads-n8n) · [Workflow n8n](https://github.com/cadualvg/api-leads-n8n/blob/main/n8n/lead-delivery.json)
 
 ## Landing pages em destaque
 
